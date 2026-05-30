@@ -1,10 +1,13 @@
 // ==UserScript==
 // @name         YouTube Force Unmuted Start
 // @namespace    https://tampermonkey.net/
-// @version      0.1
+// @version      0.2
 // @description  Versucht YouTube-Starts stummgeschaltet zu verhindern und Videos automatisch zu entmuten.
+// @author       ValenVanHel
 // @match        https://www.youtube.com/*
-// @match        https://youtube.com/*
+// @match        https://m.youtube.com/*
+// @match        https://youtu.be/*
+// @exclude      https://www.youtube.com/live_chat*
 // @run-at       document-start
 // @grant        none
 // ==/UserScript==
